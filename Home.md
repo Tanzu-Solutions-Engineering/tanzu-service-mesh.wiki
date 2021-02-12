@@ -16,8 +16,6 @@ fully address these challenges, but a service mesh can.
 
 ### **Introduction to VMware Tanzu™ Service Mesh™, Built on VMware NSX®**
 
-![](https://docs.vmware.com/en/VMware-Tanzu-Service-Mesh/services/concepts-guide/images/GUID-39D3608D-55C4-4A80-80C9-6AEC59C6BA4E-high.png)
-
 A service mesh addresses challenges associated with a microservices architecture.
 However, the service mesh itself introduces new challenges related to multiple Kubernetes
 cluster/multi-cloud operations and the limited scope of most service meshes today, which
