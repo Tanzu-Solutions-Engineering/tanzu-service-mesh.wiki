@@ -1,4 +1,4 @@
-****Welcome to the tanzu-service-mesh wiki!****
+*Welcome to the tanzu-service-mesh wiki!*
 
 **The Rise of Microservices Architectures Brings New Challenges**
 
