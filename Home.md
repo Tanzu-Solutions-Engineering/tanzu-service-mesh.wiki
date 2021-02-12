@@ -14,10 +14,9 @@ often written in different coding languages. Some of the workarounds to address 
 problems—like API gateways, language-specific libraries, and northside proxies—do not
 fully address these challenges, but a service mesh can.
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fblogs.vmware.com%2Fnetworkvirtualization%2F2019%2F11%2Fnsx-service-mesh-on-vmware-
-tanzu.html%2F&psig=AOvVaw3kqJR05l9p06bWqZsK4zLP&ust=1613257913189000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCPiEm5285e4CFQAAAAAdAAAAABAD)
-
 ### **Introduction to VMware Tanzu™ Service Mesh™, Built on VMware NSX®**
+
+![](https://docs.vmware.com/en/VMware-Tanzu-Service-Mesh/services/concepts-guide/images/GUID-39D3608D-55C4-4A80-80C9-6AEC59C6BA4E-high.png)
 
 A service mesh addresses challenges associated with a microservices architecture.
 However, the service mesh itself introduces new challenges related to multiple Kubernetes
