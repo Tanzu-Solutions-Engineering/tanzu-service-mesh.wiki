@@ -15,7 +15,7 @@ problems—like API gateways, language specific libraries, and northside proxies
 fully address these challenges, but a service mesh can.
 
 
-Introduction to VMware Tanzu™ Service Mesh™, Built on VMware NSX®
+**Introduction to VMware Tanzu™ Service Mesh™, Built on VMware NSX®**
 
 A service mesh addresses challenges associated with a microservices architecture.
 However, the service mesh itself introduces new challenges related to multiple Kubernetes
@@ -27,10 +27,7 @@ users-to-service-to data communication, Tanzu Service Mesh is able to control, s
 and operate applications, no matter where their components are deployed.
 
 
-
-
-
-Widening the Scope of the Mesh
+**Widening the Scope of the Mesh**
 
 All service mesh implementations are focused on bringing visibility, traffic management,
 and security to service-to-service communications at Layer 7. But application flows are
@@ -47,7 +44,7 @@ Tanzu Service Mesh to have visibility into the entire transaction all the way to
 datastore. With this visibility, access can be logged for auditing and security purposes.
 When this level of visibility is achieved, policies can be used to control access to the data.
 
-Tanzu Service Mesh Architectural Overview
+**Tanzu Service Mesh Architectural Overview**
 
 Tanzu Service Mesh uses Istio as a data plane abstraction for Kubernetes workloads.
 When deploying Istio, it’s typically tied to a single Kubernetes cluster. Istio users don’t
