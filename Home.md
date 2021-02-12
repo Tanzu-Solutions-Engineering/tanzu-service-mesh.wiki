@@ -2,17 +2,17 @@
 
 ## **The Rise of Microservices Architectures Brings New Challenges**
 
-### Application architectures are constantly changing. Over the past several years, the
-### application space has evolved from monolithic to service-oriented architecture (SOA) to
-### microservices. In a microservices architecture, latency is introduced between services in
-### the service chain, which will affect the entire application and the user experience. Another
-### challenge is troubleshooting and identifying the root cause of issues when they occur.
-### This is usually done using tracing, which allows you to understand the communication
-### and transaction flow of the applications. Troubleshooting is also hampered by the fact that
-### applications built in microservices architectures are composed of many different services,
-### often written in different coding languages. Some of the workarounds to address these
-### problems—like API gateways, language specific libraries, and northside proxies—do not
-### fully address these challenges, but a service mesh can.
+Application architectures are constantly changing. Over the past several years, the
+application space has evolved from monolithic to service-oriented architecture (SOA) to
+microservices. In a microservices architecture, latency is introduced between services in
+the service chain, which will affect the entire application and the user experience. Another
+challenge is troubleshooting and identifying the root cause of issues when they occur.
+This is usually done using tracing, which allows you to understand the communication
+and transaction flow of the applications. Troubleshooting is also hampered by the fact that
+applications built in microservices architectures are composed of many different services,
+often written in different coding languages. Some of the workarounds to address these
+problems—like API gateways, language-specific libraries, and northside proxies—do not
+fully address these challenges, but a service mesh can.
 
 
 ## **Introduction to VMware Tanzu™ Service Mesh™, Built on VMware NSX®**
