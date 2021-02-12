@@ -1,6 +1,6 @@
 Welcome to the tanzu-service-mesh wiki!
 
-The Rise of Microservices Architectures Brings New Challenges
+**The Rise of Microservices Architectures Brings New Challenges**
 
 Application architectures are constantly changing. Over the past several years, the
 application space has evolved from monolithic to service-oriented architecture (SOA) to
